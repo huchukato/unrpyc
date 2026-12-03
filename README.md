@@ -1,6 +1,7 @@
 > **Fork note (huchukato)**: this fork adds support for the **Ren'Py 8.5/8.6 testsuite format** — it can decompile `.rpyc` files produced by games built with the latest Ren'Py SDK (verified up to **8.6.2**). Used by [Ren'Py Translator](https://github.com/huchukato/RenPy-Translator), [RenPy ImageForge](https://github.com/huchukato/RenPy-ImageForge) and [RenPy Fan-Video](https://github.com/huchukato/RenPy-Fan-Video).
 
-# Unrpyc, the Ren'Py script decompiler
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/S6S21U9QDE)# Unrpyc, the Ren'Py script decompiler
 [![Python Version][py]][l_py] [![Python Version][renpy]][l_renpy] [![MIT][b_licence]][l_licence] ![Downloads][b_downloads]<br>
 **Unrpyc** is a tool to decompile Ren'Py (http://www.renpy.org) compiled .rpyc script files. It will
 not extract files from .rpa archives. For that, use [rpatool](https://github.com/Shizmob/rpatool) or [UnRPA](https://github.com/Lattyware/unrpa).
